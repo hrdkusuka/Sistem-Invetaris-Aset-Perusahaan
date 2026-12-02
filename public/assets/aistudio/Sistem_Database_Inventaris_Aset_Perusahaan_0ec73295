@@ -1,0 +1,13 @@
+NO,PETUNJUK
+1,Template header dasar Database Inventaris Aset Perusahaan; belum berisi data aset.
+2,Baris pertama setiap sheet adalah header. Isi data mulai baris kedua.
+3,"ASSET_ID adalah penghubung utama antara ASSETS dan sheet spesifikasi, dokumen, foto, relasi, serta riwayat."
+4,"Data umum aset dicatat hanya di ASSETS: kode, nama, kategori, metode tracking, jumlah, tanggal/nilai perolehan, lokasi, departemen, penanggung jawab, kondisi, dan status."
+5,Setiap ASSET_ID hanya boleh mempunyai satu baris spesifikasi utama pada sheet kategori yang sesuai.
+6,"LOCATION_ID, DEPARTMENT_ID, EMPLOYEE_ID dan data umum lainnya tidak diulang pada sheet spesifikasi kategori."
+7,"Relasi induk-anak/komponen/set dicatat di ASSET_RELATIONS, bukan dengan PARENT_ASSET_ID di ASSETS."
+8,Dokumen dan foto dikelola terpusat melalui ASSET_DOCUMENTS dan ASSET_PHOTOS.
+9,"TRACKING_METHOD: INDIVIDUAL, SET, GROUP. Untuk INDIVIDUAL, QUANTITY harus 1."
+10,Nama tab Excel maksimal 31 karakter. ASSET_WH_HANDLING adalah alias untuk nama logis ASSET_WAREHOUSE_HANDLING_EQUIPMENT; rename tab setelah impor ke Google Sheets jika diperlukan.
+11,"Template ini berisi header dan master kategori/subkategori awal. Dropdown, rumus, proteksi, workflow, dan Apps Script belum dibuat."
+12,Format tanggal disarankan dd/MM/yyyy; timestamp dd/MM/yyyy HH:mm:ss; zona waktu Asia/Jakarta.

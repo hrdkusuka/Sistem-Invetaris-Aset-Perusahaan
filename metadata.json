@@ -1,0 +1,6 @@
+{
+  "name": "AsetKu Enterprise — Sistem Inventaris & Aset Perusahaan",
+  "description": "Sistem Inventaris dan Manajemen Aset Perusahaan berbasis 41 sheet Google Sheets (25 kategori aset, 297 subkategori, histori mutasi otomatis, analitik nilai aset, peringatan jatuh tempo, QR Code, dan import/export Excel).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
